@@ -1,0 +1,9 @@
+services:
+  micael-tech:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: micael-tech
+    restart: unless-stopped
+    ports:
+      - "${PORT:-8080}:80"
